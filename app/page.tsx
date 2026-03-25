@@ -39,7 +39,7 @@ const Page = () => {
       >
         {loading && <Spinner />}
         <span className={loading ? "ms-2" : ""}>
-          {loading ? "Loading..." : "Go Dashboard"}
+          {loading ? "Loading..." : "Dashboard ➝"}
         </span>
       </button>
     </div>
